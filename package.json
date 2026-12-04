@@ -23,7 +23,7 @@
     "@axe-core/playwright": "4.13.0",
     "@eslint/js": "10.0.1",
     "@google/design.md": "0.4.0",
-    "@playwright/test": "1.56.1",
+    "@playwright/test": "1.65.2",
     "eslint": "10.11.0",
     "globals": "17.12.0",
     "web-ext": "10.7.0",
